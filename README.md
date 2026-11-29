@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Raju Muke
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python+%7C+Go+%7C+TypeScript;AWS+%7C+Cassandra+%7C+PostgreSQL;10%2B+years+building+microservices;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python+%7C+Go+%7C+TypeScript;AWS+%7C+Cassandra+%7C+PostgreSQL;10%2B+years+building+microservices;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=640&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
