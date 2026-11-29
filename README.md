@@ -35,8 +35,9 @@
 
 | Project | Contribution |
 |---|---|
-| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | Merged fix ([#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927)) |
-| [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | Security guard hardening and triage fixes ([#70](https://github.com/andypitcher/ponytail-sec/pull/70), [#71](https://github.com/andypitcher/ponytail-sec/pull/71), [#72](https://github.com/andypitcher/ponytail-sec/pull/72)) |
+| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | Merged docs fix ([#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927)) |
+| [SunilMaurya-18/LakeWire](https://github.com/SunilMaurya-18/LakeWire) | Merged Helm docs ([#12](https://github.com/SunilMaurya-18/LakeWire/pull/12)); CLI, cost and test improvements in review |
+| [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | Security guard hardening and triage fixes (in review) ([#70](https://github.com/andypitcher/ponytail-sec/pull/70), [#71](https://github.com/andypitcher/ponytail-sec/pull/71)) |
 
 ## 🚀 Projects
 
