@@ -16,7 +16,7 @@
   <a href="https://github.com/rajumuke-dev?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/rajumuke-dev?color=55960c&style=for-the-badge&labelColor=488207&logo=star" alt="Total stars" /></a>
 </p>
 
-<h4 align="center">⭐ Star history of my repos: <a href="https://star-history.com/#rajumuke-dev/copilot-voice-input&rajumuke-dev/repo-whisperer&rajumuke-dev/interview-copilot&Date">star-history.com</a></h4>
+<h4 align="center">⭐ Star history of my repos: <a href="https://star-history.com/#rajumuke-dev/copilot-voice-input&rajumuke-dev/ebook-explainer&rajumuke-dev/fat-cat-reminder&Date">star-history.com</a></h4>
 
 ---
 
@@ -51,8 +51,6 @@
 
 | Project | Stack |
 |---|---|
-| [repo-whisperer](https://github.com/rajumuke-dev/repo-whisperer) | JavaScript |
-| [interview-copilot](https://github.com/rajumuke-dev/interview-copilot) | JavaScript |
 | [copilot-voice-input](https://github.com/rajumuke-dev/copilot-voice-input) | Java |
 | [creative-classes-calling-app](https://github.com/rajumuke-dev/creative-classes-calling-app) | Kotlin |
 | [fat-cat-reminder](https://github.com/rajumuke-dev/fat-cat-reminder) | Swift |
