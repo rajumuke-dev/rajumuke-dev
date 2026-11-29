@@ -67,6 +67,7 @@
 | Project | Stack |
 |---|---|
 | [certpeek](https://github.com/rajumuke-dev/certpeek) | Rust |
+| [askdocs-rag](https://github.com/rajumuke-dev/askdocs-rag) | Python |
 | [copilot-voice-input](https://github.com/rajumuke-dev/copilot-voice-input) | Java |
 | [creative-classes-calling-app](https://github.com/rajumuke-dev/creative-classes-calling-app) | Kotlin |
 | [fat-cat-reminder](https://github.com/rajumuke-dev/fat-cat-reminder) | Swift |
