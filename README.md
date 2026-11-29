@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Raju Muke
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+TypeScript;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python+%7C+Go;AWS+%7C+Cassandra+%7C+PostgreSQL;10%2B+years+building+microservices;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -35,8 +35,10 @@
 
 ## 🌱 About me
 
-- 💼 Principal Software Engineer working with Java, Spring Boot, microservices and Public Key Infrastructure (PKI)
-- 🔐 Interested in application security, developer tooling and AI-assisted coding
+- 💼 Principal Software Engineer with 10+ years building scalable, fault-tolerant microservices
+- 🔐 Currently building IoT Public Key Infrastructure (PKI) at DigiCert: certificate lifecycle, post-quantum (ML-KEM) certificates and Kafka event pipelines
+- ⚡ Performance focus: cut a Cassandra query from 45 ms to under 1 ms (60x) with partition-key reads
+- 🤖 Pioneering AI-assisted engineering: multi-agent workflows, custom Copilot agents and spec-driven development
 - 👯 Looking to collaborate on open-source developer tools and security projects
 
 ## 🤝 Open-source contributions
@@ -58,8 +60,20 @@
 
 ## 💻 Tools and technologies
 
+<table align="center">
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /><br>Java</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" /><br>Spring Boot</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /><br>Python</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="Go" /><br>Go</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br>AWS</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cassandra" width="48" height="48" alt="Cassandra" /><br>Cassandra</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" /><br>PostgreSQL</td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,ts,js,react,nodejs,swift,ruby,python,bash,mysql,docker,kubernetes,gradle,git,linux&perline=9" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=kafka,kubernetes,docker,redis,elasticsearch,mysql,azure,gcp,jenkins,githubactions,fastapi,kotlin,swift,ts,react,selenium,cypress,linux&perline=9" alt="More skills" />
 </p>
 
 ## 🐍 Contribution snake
