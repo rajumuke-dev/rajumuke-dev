@@ -50,6 +50,7 @@
 - ⚡ Performance focus: cut a Cassandra query from 45 ms to under 1 ms (60x) with partition-key reads
 - 🤖 Pioneering AI-assisted engineering: multi-agent workflows, custom Copilot agents and spec-driven development
 - 🚨 Building [IncidentPilot](https://github.com/rajumuke-dev/incidentpilot), an open-source AI on-call agent that uses Model Context Protocol (MCP) tools and asks before it acts, with evals for root cause, actions taken and prompt-injection resistance
+- 🧬 Built [mutantswarm](https://github.com/rajumuke-dev/mutantswarm): parallel AI subagents write tests, and mutation testing keeps only the ones that catch bugs (32.1% → 98.7% mutation score on the example)
 - 👯 Looking to collaborate on open-source developer tools and security projects
 
 ## 🤝 Open-source contributions
@@ -64,6 +65,7 @@
 
 | Project | Stack |
 |---|---|
+| [mutantswarm](https://github.com/rajumuke-dev/mutantswarm) | Python · AI agents · Mutation testing |
 | [incidentpilot](https://github.com/rajumuke-dev/incidentpilot) | Python · MCP · LLM agents · Evals |
 | [certpeek](https://github.com/rajumuke-dev/certpeek) | Rust |
 | [askdocs-rag](https://github.com/rajumuke-dev/askdocs-rag) | Python |
