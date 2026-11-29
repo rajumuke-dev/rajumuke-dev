@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Raju Muke
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer;Java+%7C+Spring+Boot+%7C+TypeScript;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+TypeScript;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## 🌱 About me
 
-- 💼 Backend engineer working with Java, Spring Boot, microservices and Public Key Infrastructure (PKI)
+- 💼 Principal Software Engineer working with Java, Spring Boot, microservices and Public Key Infrastructure (PKI)
 - 🔐 Interested in application security, developer tooling and AI-assisted coding
 - 👯 Looking to collaborate on open-source developer tools and security projects
 
