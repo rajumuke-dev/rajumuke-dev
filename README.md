@@ -66,6 +66,7 @@
 
 | Project | Stack |
 |---|---|
+| [certpeek](https://github.com/rajumuke-dev/certpeek) | Rust |
 | [copilot-voice-input](https://github.com/rajumuke-dev/copilot-voice-input) | Java |
 | [creative-classes-calling-app](https://github.com/rajumuke-dev/creative-classes-calling-app) | Kotlin |
 | [fat-cat-reminder](https://github.com/rajumuke-dev/fat-cat-reminder) | Swift |
@@ -95,7 +96,7 @@
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,azure,gcp,jenkins,githubactions,fastapi,swift,react,selenium,cypress,linux&perline=11" alt="More skills" />
+  <img src="https://skillicons.dev/icons?i=rust,mysql,azure,gcp,jenkins,githubactions,fastapi,swift,react,selenium,cypress,linux&perline=12" alt="More skills" />
 </p>
 
 ## 🐍 Contribution snake
