@@ -42,9 +42,6 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=rajumuke-dev&theme=gotham&hide_border=true" alt="Streak stats" />
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph/?username=rajumuke-dev&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" alt="Activity graph" />
-</p>
 
 ## 🌱 About me
 
