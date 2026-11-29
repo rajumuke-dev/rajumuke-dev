@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Raju Muke
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python+%7C+Go;AWS+%7C+Cassandra+%7C+PostgreSQL;10%2B+years+building+microservices;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?lines=Principal+Software+Engineer;Java+%7C+Spring+Boot+%7C+Python+%7C+Go+%7C+TypeScript;AWS+%7C+Cassandra+%7C+PostgreSQL;10%2B+years+building+microservices;Open+Source+Contributor;Always+learning+new+things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -66,14 +66,23 @@
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=spring" width="48" height="48" alt="Spring Boot" /><br>Spring Boot</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /><br>Python</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=go" width="48" height="48" alt="Go" /><br>Go</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /><br>TypeScript</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kotlin" width="48" height="48" alt="Kotlin" /><br>Kotlin</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br>AWS</td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kubernetes" width="48" height="48" alt="Kubernetes" /><br>Kubernetes</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kafka" width="48" height="48" alt="Kafka" /><br>Kafka</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" /><br>Docker</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" /><br>Redis</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cassandra" width="48" height="48" alt="Cassandra" /><br>Cassandra</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" /><br>PostgreSQL</td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=elasticsearch" width="48" height="48" alt="Elasticsearch" /><br>Elasticsearch</td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kafka,kubernetes,docker,redis,elasticsearch,mysql,azure,gcp,jenkins,githubactions,fastapi,kotlin,swift,ts,react,selenium,cypress,linux&perline=9" alt="More skills" />
+  <img src="https://skillicons.dev/icons?i=mysql,azure,gcp,jenkins,githubactions,fastapi,swift,react,selenium,cypress,linux&perline=11" alt="More skills" />
 </p>
 
 ## 🐍 Contribution snake
