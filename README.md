@@ -10,6 +10,14 @@
   <img src="https://komarev.com/ghpvc/?username=rajumuke-dev&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajumuke/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/rajumuke-dev?tab=followers"><img src="https://custom-icon-badges.demolab.com/github/followers/rajumuke-dev?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white" alt="Follow" /></a>
+  <a href="https://github.com/rajumuke-dev?tab=repositories&sort=stargazers"><img src="https://custom-icon-badges.demolab.com/github/stars/rajumuke-dev?color=55960c&style=for-the-badge&labelColor=488207&logo=star" alt="Total stars" /></a>
+</p>
+
+<h4 align="center">⭐ Star history of my repos: <a href="https://star-history.com/#rajumuke-dev/copilot-voice-input&rajumuke-dev/repo-whisperer&rajumuke-dev/interview-copilot&Date">star-history.com</a></h4>
+
 ---
 
 ## 📊 GitHub Stats and Activity
@@ -55,3 +63,10 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,kotlin,ts,js,react,nodejs,swift,ruby,python,bash,mysql,docker,kubernetes,gradle,git,linux&perline=9" alt="Skills" />
 </p>
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajumuke-dev/rajumuke-dev/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/rajumuke-dev/rajumuke-dev/output/github-snake.svg" />
+</picture>
