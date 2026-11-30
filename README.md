@@ -36,7 +36,7 @@
 ## 📊 GitHub Stats and Activity
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=rajumuke-dev&show_icons=true&theme=gotham&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=rajumuke-dev&show_icons=true&theme=gotham&hide_border=true" alt="GitHub stats" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajumuke-dev&layout=compact&theme=gotham&hide_border=true" alt="Top languages" />
 </p>
 <p align="center">
