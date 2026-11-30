@@ -55,24 +55,39 @@
 
 ## 🤝 Open-source contributions
 
-| Project | Contribution |
-|---|---|
-| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | Merged docs fix ([#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927)) |
-| [SunilMaurya-18/LakeWire](https://github.com/SunilMaurya-18/LakeWire) | Merged Helm docs ([#12](https://github.com/SunilMaurya-18/LakeWire/pull/12)); CLI, cost and test improvements in review |
-| [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | Security guard hardening and triage fixes (in review) ([#70](https://github.com/andypitcher/ponytail-sec/pull/70), [#71](https://github.com/andypitcher/ponytail-sec/pull/71)) |
+<!-- CONTRIBUTIONS:START -->
+**11** pull requests (**2** merged) and **4** issues reported across **8** projects.
+
+✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
+
+| Project | ⭐ Stars | Pull requests | Issues reported |
+|---|---:|---|---|
+| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,946 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
+| [SunilMaurya-18/LakeWire](https://github.com/SunilMaurya-18/LakeWire) | 0 | ✅ [#12](https://github.com/SunilMaurya-18/LakeWire/pull/12 "docs: add Helm values.yaml sketch") 🟡 [#16](https://github.com/SunilMaurya-18/LakeWire/pull/16 "feat(cli): print one row per RecordBatch in inspect object") 🟡 [#15](https://github.com/SunilMaurya-18/LakeWire/pull/15 "fix(cli): flush stdout and stderr before exit") 🟡 [#14](https://github.com/SunilMaurya-18/LakeWire/pull/14 "feat(cost): add GCP us-central1 list prices") 🟡 [#13](https://github.com/SunilMaurya-18/LakeWire/pull/13 "feat(cli): print log start and high watermark in topics describe") 🟡 [#11](https://github.com/SunilMaurya-18/LakeWire/pull/11 "test: assert every ErrorMapping row maps to a short Kafka code without stack trace") | — |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,376 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,339 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
+| [google/adk-python](https://github.com/google/adk-python) | 22,447 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,084 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
+| [boxed/mutmut](https://github.com/boxed/mutmut) | 1,611 | 🟡 [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
+| [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | 62 | 🟡 [#71](https://github.com/andypitcher/ponytail-sec/pull/71 "fix(triage): read evidence from a pipe, not one jq argument") 🟡 [#70](https://github.com/andypitcher/ponytail-sec/pull/70 "fix(guard): flag C0/C1 control characters as hidden text") | — |
+<!-- CONTRIBUTIONS:END -->
+
+<sub>Tables refresh daily from the GitHub API.</sub>
 
 ## 🚀 Projects
 
-| Project | Stack |
-|---|---|
-| [mutantswarm](https://github.com/rajumuke-dev/mutantswarm) | Python · AI agents · Mutation testing |
-| [incidentpilot](https://github.com/rajumuke-dev/incidentpilot) | Python · MCP · LLM agents · Evals |
-| [certpeek](https://github.com/rajumuke-dev/certpeek) | Rust |
-| [askdocs-rag](https://github.com/rajumuke-dev/askdocs-rag) | Python |
-| [copilot-voice-input](https://github.com/rajumuke-dev/copilot-voice-input) | Java |
-| [creative-classes-calling-app](https://github.com/rajumuke-dev/creative-classes-calling-app) | Kotlin |
-| [fat-cat-reminder](https://github.com/rajumuke-dev/fat-cat-reminder) | Swift |
-| [ebook-explainer](https://github.com/rajumuke-dev/ebook-explainer) | Swift |
+<!-- PROJECTS:START -->
+| Project | What it does | Language | ⭐ |
+|---|---|---|---:|
+| [incidentpilot](https://github.com/rajumuke-dev/incidentpilot) | 🚨 Open-source AI on-call agent: investigates alerts through MCP tools, proposes the fix, and waits for your OK. Local LLMs or OpenAI. | Python | 1 |
+| [mutantswarm](https://github.com/rajumuke-dev/mutantswarm) | Parallel AI subagents write tests; mutation testing keeps only the ones that catch bugs. Plugin for GitHub Copilot CLI and Claude Code. | Python | 1 |
+| [askdocs-rag](https://github.com/rajumuke-dev/askdocs-rag) | 📚 Ask questions about your docs and get cited answers. Tiny RAG service: BM25 + any OpenAI-compatible LLM (Ollama, OpenAI). | Python | 1 |
+| [certpeek](https://github.com/rajumuke-dev/certpeek) | 🔐 Rust CLI that inspects X.509 certificates and fails CI before they expire. Post-quantum aware. | Rust | 1 |
+| [copilot-voice-input](https://github.com/rajumuke-dev/copilot-voice-input) | 🎙️ Talk to GitHub Copilot Chat in IntelliJ IDEA. 100% local speech-to-text with whisper.cpp. | Java | 2 |
+| [fat-cat-reminder](https://github.com/rajumuke-dev/fat-cat-reminder) | 🐱 macOS menu-bar break reminder: a fat cat walks across your screen to remind you to rest and drink water. | Swift | 2 |
+| [ebook-explainer](https://github.com/rajumuke-dev/ebook-explainer) | 📚 macOS app that turns any technical ebook (PDF/EPUB) into kid-level stories you can read, listen to or take a quiz on. | Swift | 2 |
+| [creative-classes-calling-app](https://github.com/rajumuke-dev/creative-classes-calling-app) | 📞 Android app for teachers to call parents from an Excel list, record call outcomes and share a professional report. | Kotlin | 2 |
+<!-- PROJECTS:END -->
 
 ## 💻 Tools and technologies
 
