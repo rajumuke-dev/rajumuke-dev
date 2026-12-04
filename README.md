@@ -56,22 +56,22 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**12** pull requests (**2** merged) and **5** issues reported across **10** projects.
+**12** pull requests (**4** merged) and **5** issues reported across **10** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
 | Project | ⭐ Stars | Pull requests | Issues reported |
 |---|---:|---|---|
-| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,952 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
+| [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | 62 | ✅ [#71](https://github.com/andypitcher/ponytail-sec/pull/71 "fix(triage): read evidence from a pipe, not one jq argument") ✅ [#70](https://github.com/andypitcher/ponytail-sec/pull/70 "fix(guard): flag C0/C1 control characters as hidden text") | — |
+| [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,950 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
 | [SunilMaurya-18/LakeWire](https://github.com/SunilMaurya-18/LakeWire) | 0 | ✅ [#12](https://github.com/SunilMaurya-18/LakeWire/pull/12 "docs: add Helm values.yaml sketch") 🟡 [#16](https://github.com/SunilMaurya-18/LakeWire/pull/16 "feat(cli): print one row per RecordBatch in inspect object") 🟡 [#15](https://github.com/SunilMaurya-18/LakeWire/pull/15 "fix(cli): flush stdout and stderr before exit") 🟡 [#14](https://github.com/SunilMaurya-18/LakeWire/pull/14 "feat(cost): add GCP us-central1 list prices") 🟡 [#13](https://github.com/SunilMaurya-18/LakeWire/pull/13 "feat(cli): print log start and high watermark in topics describe") 🟡 [#11](https://github.com/SunilMaurya-18/LakeWire/pull/11 "test: assert every ErrorMapping row maps to a short Kafka code without stack trace") | — |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,444 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,362 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 41,794 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
-| [google/adk-python](https://github.com/google/adk-python) | 22,491 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,484 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,382 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 41,817 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
+| [google/adk-python](https://github.com/google/adk-python) | 22,516 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,087 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
-| [boxed/mutmut](https://github.com/boxed/mutmut) | 1,618 | 🟡 [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
+| [boxed/mutmut](https://github.com/boxed/mutmut) | 1,623 | 🟡 [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
 | [theofidry/awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) | 484 | 🟡 [#108](https://github.com/theofidry/awesome-mutation-testing/pull/108 "Add mutantswarm to Related tools") | — |
-| [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | 62 | 🟡 [#71](https://github.com/andypitcher/ponytail-sec/pull/71 "fix(triage): read evidence from a pipe, not one jq argument") 🟡 [#70](https://github.com/andypitcher/ponytail-sec/pull/70 "fix(guard): flag C0/C1 control characters as hidden text") | — |
 <!-- CONTRIBUTIONS:END -->
 
 <sub>Tables refresh daily from the GitHub API.</sub>
