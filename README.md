@@ -40,7 +40,7 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajumuke-dev&layout=compact&theme=gotham&hide_border=true" alt="Top languages" />
 </p>
 <!-- ACTIVITY:START -->
-<p align="center"><b>173</b> contributions in the last year: 77 commits, 50 pull requests, 6 issues, 0 reviews</p>
+<p align="center"><b>169</b> contributions in the last year: 76 commits, 50 pull requests, 6 issues, 0 reviews</p>
 <!-- ACTIVITY:END -->
 
 ## 🌱 About me
@@ -67,7 +67,7 @@
 | [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,956 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
 | [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1,592 | ✅ [#15545](https://github.com/mxsm/rocketmq-rust/pull/15545 "[ISSUE #15543]📝Document boundary behavior of ConsumeQueueTrait time lookup") | — |
 | [jannskiee/floe](https://github.com/jannskiee/floe) | 223 | ✅ [#1177](https://github.com/jannskiee/floe/pull/1177 "test(server): measure stringify overflow on the message the server sends") | — |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,134 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,135 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,581 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,347 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
 | [google/adk-python](https://github.com/google/adk-python) | 22,784 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
