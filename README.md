@@ -40,7 +40,7 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajumuke-dev&layout=compact&theme=gotham&hide_border=true" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=rajumuke-dev&theme=gotham&hide_border=true" alt="Streak stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=rajumuke-dev&theme=gotham&hide_border=true&v=20261222" alt="Streak stats" />
 </p>
 
 ## 🌱 About me
