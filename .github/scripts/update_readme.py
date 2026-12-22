@@ -20,6 +20,26 @@ def get(path: str):
         return json.load(resp)
 
 
+def activity() -> str:
+    query = (
+        'query($u:String!){user(login:$u){contributionsCollection{totalCommitContributions '
+        'totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions '
+        'contributionCalendar{totalContributions}}}}'
+    )
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query, "variables": {"u": USER}}).encode(),
+        headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        c = json.load(resp)["data"]["user"]["contributionsCollection"]
+    return (
+        f"<p align=\"center\"><b>{c['contributionCalendar']['totalContributions']}</b> contributions in the last year: "
+        f"{c['totalCommitContributions']} commits, {c['totalPullRequestContributions']} pull requests, "
+        f"{c['totalIssueContributions']} issues, {c['totalPullRequestReviewContributions']} reviews</p>"
+    )
+
+
 def cell(text: str) -> str:
     return " ".join(text.split()).replace("|", "\\|")
 
@@ -95,7 +115,7 @@ def replace(text: str, section: str, body: str) -> str:
 def main() -> None:
     with open(README, encoding="utf-8") as f:
         text = f.read()
-    new = replace(replace(text, "CONTRIBUTIONS", contributions()), "PROJECTS", projects())
+    new = replace(replace(replace(text, "CONTRIBUTIONS", contributions()), "PROJECTS", projects()), "ACTIVITY", activity())
     if new != text:
         with open(README, "w", encoding="utf-8") as f:
             f.write(new)

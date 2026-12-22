@@ -25,5 +25,5 @@ jobs:
           git diff --quiet README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update README contributions and projects"
+          git commit -am "Update README contributions, projects and activity"
           git push

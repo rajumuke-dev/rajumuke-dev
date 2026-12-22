@@ -39,9 +39,9 @@
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=rajumuke-dev&show_icons=true&theme=gotham&hide_border=true" alt="GitHub stats" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajumuke-dev&layout=compact&theme=gotham&hide_border=true" alt="Top languages" />
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=rajumuke-dev&theme=gotham&hide_border=true" alt="Streak stats" />
-</p>
+<!-- ACTIVITY:START -->
+<p align="center"><b>173</b> contributions in the last year: 77 commits, 50 pull requests, 6 issues, 0 reviews</p>
+<!-- ACTIVITY:END -->
 
 ## 🌱 About me
 
@@ -65,7 +65,7 @@
 | [SunilMaurya-18/LakeWire](https://github.com/SunilMaurya-18/LakeWire) | 0 | ✅ [#16](https://github.com/SunilMaurya-18/LakeWire/pull/16 "feat(cli): print one row per RecordBatch in inspect object") ✅ [#15](https://github.com/SunilMaurya-18/LakeWire/pull/15 "fix(cli): flush stdout and stderr before exit") ✅ [#12](https://github.com/SunilMaurya-18/LakeWire/pull/12 "docs: add Helm values.yaml sketch") 🟡 [#14](https://github.com/SunilMaurya-18/LakeWire/pull/14 "feat(cost): add GCP us-central1 list prices") 🟡 [#13](https://github.com/SunilMaurya-18/LakeWire/pull/13 "feat(cli): print log start and high watermark in topics describe") 🟡 [#11](https://github.com/SunilMaurya-18/LakeWire/pull/11 "test: assert every ErrorMapping row maps to a short Kafka code without stack trace") | — |
 | [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | 93 | ✅ [#71](https://github.com/andypitcher/ponytail-sec/pull/71 "fix(triage): read evidence from a pipe, not one jq argument") ✅ [#70](https://github.com/andypitcher/ponytail-sec/pull/70 "fix(guard): flag C0/C1 control characters as hidden text") | — |
 | [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,956 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
-| [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1,591 | ✅ [#15545](https://github.com/mxsm/rocketmq-rust/pull/15545 "[ISSUE #15543]📝Document boundary behavior of ConsumeQueueTrait time lookup") | — |
+| [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1,592 | ✅ [#15545](https://github.com/mxsm/rocketmq-rust/pull/15545 "[ISSUE #15543]📝Document boundary behavior of ConsumeQueueTrait time lookup") | — |
 | [jannskiee/floe](https://github.com/jannskiee/floe) | 223 | ✅ [#1177](https://github.com/jannskiee/floe/pull/1177 "test(server): measure stringify overflow on the message the server sends") | — |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,134 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,581 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
