@@ -20,6 +20,17 @@ def get(path: str):
         return json.load(resp)
 
 
+def total_contributions() -> int:
+    query = 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions}}}}'
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query, "variables": {"u": USER}}).encode(),
+        headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+
+
 def cell(text: str) -> str:
     return " ".join(text.split()).replace("|", "\\|")
 
@@ -65,6 +76,8 @@ def contributions() -> str:
     merged = sum(len(r["merged"]) for r in repos.values())
     issues_total = sum(len(r["issues"]) for r in repos.values())
     return "\n".join([
+        f"**{total_contributions():,}** contributions in the last year.",
+        "",
         f"**{prs_total}** pull requests (**{merged}** merged) and **{issues_total}** issues reported across **{len(repos)}** projects.",
         "",
         "✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed",

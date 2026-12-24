@@ -56,6 +56,8 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
+**200** contributions in the last year.
+
 **41** pull requests (**12** merged) and **5** issues reported across **27** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
@@ -91,7 +93,7 @@
 | [modelpath-dev/ShieldPrompt](https://github.com/modelpath-dev/ShieldPrompt) | 0 | 🟡 [#31](https://github.com/modelpath-dev/ShieldPrompt/pull/31 "Don't mask digits inside hashes and wallet addresses as phone numbers") 🟡 [#30](https://github.com/modelpath-dev/ShieldPrompt/pull/30 "Add --json to shieldprompt inspect") 🟡 [#29](https://github.com/modelpath-dev/ShieldPrompt/pull/29 "Detect private keys pasted as PEM blocks") 🟡 [#28](https://github.com/modelpath-dev/ShieldPrompt/pull/28 "Detect JSON Web Tokens") 🟡 [#26](https://github.com/modelpath-dev/ShieldPrompt/pull/26 "Detect IPv6 addresses") | — |
 <!-- CONTRIBUTIONS:END -->
 
-<sub>Tables refresh daily from the GitHub API.</sub>
+<sub>Tables refresh hourly from the GitHub API.</sub>
 
 ## 🚀 Projects
 
