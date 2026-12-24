@@ -58,7 +58,7 @@
 <!-- CONTRIBUTIONS:START -->
 **195** public contributions in the last year.
 
-**41** pull requests (**12** merged) and **5** issues reported across **27** projects.
+**41** pull requests (**13** merged) and **5** issues reported across **27** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -69,13 +69,14 @@
 | [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,955 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5,806 | ✅ [#6856](https://github.com/melgarafael/DeskcommCRM/pull/6856 "fix(i18n): seletor de período dos relatórios em inglês") | — |
 | [neomjs/neo](https://github.com/neomjs/neo) | 3,358 | ✅ [#24569](https://github.com/neomjs/neo/pull/24569 "fix(tab): a tab's badge stands beside its label (#24564)") | — |
-| [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1,597 | ✅ [#15545](https://github.com/mxsm/rocketmq-rust/pull/15545 "[ISSUE #15543]📝Document boundary behavior of ConsumeQueueTrait time lookup") | — |
+| [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1,598 | ✅ [#15545](https://github.com/mxsm/rocketmq-rust/pull/15545 "[ISSUE #15543]📝Document boundary behavior of ConsumeQueueTrait time lookup") | — |
 | [jannskiee/floe](https://github.com/jannskiee/floe) | 224 | ✅ [#1177](https://github.com/jannskiee/floe/pull/1177 "test(server): measure stringify overflow on the message the server sends") | — |
 | [847850277/postman-gpui](https://github.com/847850277/postman-gpui) | 116 | ✅ [#353](https://github.com/847850277/postman-gpui/pull/353 "Reject malformed contains operators in .http assertions") | — |
+| [sujalmallick/pqc-migration-skill](https://github.com/sujalmallick/pqc-migration-skill) | 34 | ✅ [#292](https://github.com/sujalmallick/pqc-migration-skill/pull/292 "fix(scan): classify .t (Cram/Perl) test files as tests") | — |
 | [skudra-go/ant-docs](https://github.com/skudra-go/ant-docs) | 0 | ✅ [#43](https://github.com/skudra-go/ant-docs/pull/43 "docs: map KindInvalid and KindConflict in the errors-to-HTTP function") | — |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,211 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,616 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,401 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,400 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
 | [google/adk-python](https://github.com/google/adk-python) | 22,807 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,164 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
 | [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,628 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
@@ -87,7 +88,6 @@
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) | 211 | 🟡 [#1447](https://github.com/prapaa-ai/agav/pull/1447 "fix: skip self-update when agav is bundled inside another app") | — |
 | [skudra-go/ant](https://github.com/skudra-go/ant) | 154 | ⚪ [#654](https://github.com/skudra-go/ant/pull/654 "fix: read only the first row in Raw(...).First with pgxext") | — |
 | [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) | 119 | 🟡 [#1178](https://github.com/srpadmanabhuni/agentest/pull/1178 "test: add pass/fail trace pair for NT-021 (destination region)") | — |
-| [sujalmallick/pqc-migration-skill](https://github.com/sujalmallick/pqc-migration-skill) | 34 | 🟡 [#292](https://github.com/sujalmallick/pqc-migration-skill/pull/292 "fix(scan): classify .t (Cram/Perl) test files as tests") | — |
 | [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill) | 5 | 🟡 [#41](https://github.com/modelpath-dev/Distill/pull/41 "Detect release notes as a built-in task") 🟡 [#40](https://github.com/modelpath-dev/Distill/pull/40 "Don't treat docstring/PR description tool requests as built-in tasks") | — |
 | [krinaspil/tabheal](https://github.com/krinaspil/tabheal) | 0 | 🟡 [#19](https://github.com/krinaspil/tabheal/pull/19 "Add --max-quarantine-ratio to heal and replay CLI") 🟡 [#18](https://github.com/krinaspil/tabheal/pull/18 "Support Swiss apostrophe grouping (1'234.56) in repair_number_text") 🟡 [#17](https://github.com/krinaspil/tabheal/pull/17 "Add init-schema CLI subcommand to infer a starter schema") 🟡 [#15](https://github.com/krinaspil/tabheal/pull/15 "Add FastAPI upload example under examples/") 🟡 [#14](https://github.com/krinaspil/tabheal/pull/14 "Add PyPI Trusted Publishing workflow on GitHub Release") 🟡 [#13](https://github.com/krinaspil/tabheal/pull/13 "Add --dry-run to heal and replay CLI") 🟡 [#12](https://github.com/krinaspil/tabheal/pull/12 "Add JSON Lines output for --out and --quarantine") 🟡 [#11](https://github.com/krinaspil/tabheal/pull/11 "Support percentage strings in numeric coercion (opt-in)") | — |
 | [modelpath-dev/ShieldPrompt](https://github.com/modelpath-dev/ShieldPrompt) | 0 | 🟡 [#31](https://github.com/modelpath-dev/ShieldPrompt/pull/31 "Don't mask digits inside hashes and wallet addresses as phone numbers") 🟡 [#30](https://github.com/modelpath-dev/ShieldPrompt/pull/30 "Add --json to shieldprompt inspect") 🟡 [#29](https://github.com/modelpath-dev/ShieldPrompt/pull/29 "Detect private keys pasted as PEM blocks") 🟡 [#28](https://github.com/modelpath-dev/ShieldPrompt/pull/28 "Detect JSON Web Tokens") 🟡 [#26](https://github.com/modelpath-dev/ShieldPrompt/pull/26 "Detect IPv6 addresses") | — |
