@@ -76,7 +76,7 @@ def contributions() -> str:
     merged = sum(len(r["merged"]) for r in repos.values())
     issues_total = sum(len(r["issues"]) for r in repos.values())
     return "\n".join([
-        f"**{total_contributions():,}** contributions in the last year.",
+        f"**{total_contributions():,}** public contributions in the last year.",
         "",
         f"**{prs_total}** pull requests (**{merged}** merged) and **{issues_total}** issues reported across **{len(repos)}** projects.",
         "",
