@@ -56,7 +56,7 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**195** contributions in the last year.
+**195** public contributions in the last year.
 
 **41** pull requests (**12** merged) and **5** issues reported across **27** projects.
 
