@@ -31,6 +31,20 @@ def total_contributions() -> int:
         return json.load(resp)["data"]["user"]["contributionsCollection"]["contributionCalendar"]["totalContributions"]
 
 
+def write_badge(total: int) -> None:
+    svg = (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="495" height="110" viewBox="0 0 495 110">'
+        '<rect width="495" height="110" rx="4.5" fill="#0C1014"/>'
+        '<text x="247.5" y="60" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" '
+        f'font-size="44" font-weight="700" fill="#2AA889">{total:,}</text>'
+        '<text x="247.5" y="88" text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" '
+        'font-size="14" fill="#599CAB">public contributions in the last year</text></svg>\n'
+    )
+    os.makedirs("stats", exist_ok=True)
+    with open("stats/contributions.svg", "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def cell(text: str) -> str:
     return " ".join(text.split()).replace("|", "\\|")
 
@@ -72,11 +86,13 @@ def contributions() -> str:
         issues = [f"{issue_mark(i)} {link(i)}" for i in r["issues"]]
         rows.append(f"| [{name}](https://github.com/{name}) | {r['stars']:,} | {' '.join(prs) or '—'} | {' '.join(issues) or '—'} |")
 
+    total = total_contributions()
+    write_badge(total)
     prs_total = sum(len(r["merged"]) + len(r["open"]) + len(r["closed"]) for r in repos.values())
     merged = sum(len(r["merged"]) for r in repos.values())
     issues_total = sum(len(r["issues"]) for r in repos.values())
     return "\n".join([
-        f"**{total_contributions():,}** public contributions in the last year.",
+        f"**{total:,}** public contributions in the last year.",
         "",
         f"**{prs_total}** pull requests (**{merged}** merged) and **{issues_total}** issues reported across **{len(repos)}** projects.",
         "",
