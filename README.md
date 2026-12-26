@@ -55,9 +55,9 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**300** public contributions in the last year.
+**302** public contributions in the last year.
 
-**98** pull requests (**42** merged) and **5** issues reported across **53** projects.
+**99** pull requests (**42** merged) and **5** issues reported across **54** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -71,7 +71,7 @@
 | [SunilMaurya-18/LakeWire](https://github.com/SunilMaurya-18/LakeWire) | 0 | ✅ [#16](https://github.com/SunilMaurya-18/LakeWire/pull/16 "feat(cli): print one row per RecordBatch in inspect object") ✅ [#15](https://github.com/SunilMaurya-18/LakeWire/pull/15 "fix(cli): flush stdout and stderr before exit") ✅ [#12](https://github.com/SunilMaurya-18/LakeWire/pull/12 "docs: add Helm values.yaml sketch") 🟡 [#14](https://github.com/SunilMaurya-18/LakeWire/pull/14 "feat(cost): add GCP us-central1 list prices") 🟡 [#13](https://github.com/SunilMaurya-18/LakeWire/pull/13 "feat(cli): print log start and high watermark in topics describe") 🟡 [#11](https://github.com/SunilMaurya-18/LakeWire/pull/11 "test: assert every ErrorMapping row maps to a short Kafka code without stack trace") | — |
 | [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec) | 95 | ✅ [#71](https://github.com/andypitcher/ponytail-sec/pull/71 "fix(triage): read evidence from a pipe, not one jq argument") ✅ [#70](https://github.com/andypitcher/ponytail-sec/pull/70 "fix(guard): flag C0/C1 control characters as hidden text") | — |
 | [MNSBaanu/OpenPlan](https://github.com/MNSBaanu/OpenPlan) | 5 | ✅ [#237](https://github.com/MNSBaanu/OpenPlan/pull/237 "Mac: show ⌘ instead of Ctrl in tooltips and messages") ✅ [#236](https://github.com/MNSBaanu/OpenPlan/pull/236 "Versions: say that the oldest one is removed after 30") | — |
-| [Siddardha-CH/spring-check](https://github.com/Siddardha-CH/spring-check) | 0 | ✅ [#91](https://github.com/Siddardha-CH/spring-check/pull/91 "Add catch-throwable rule") ✅ [#90](https://github.com/Siddardha-CH/spring-check/pull/90 "Add data-on-entity rule for Lombok @Data on an @Entity") 🟡 [#89](https://github.com/Siddardha-CH/spring-check/pull/89 "Add unlimited-upload rule") | — |
+| [Siddardha-CH/spring-check](https://github.com/Siddardha-CH/spring-check) | 1 | ✅ [#91](https://github.com/Siddardha-CH/spring-check/pull/91 "Add catch-throwable rule") ✅ [#90](https://github.com/Siddardha-CH/spring-check/pull/90 "Add data-on-entity rule for Lombok @Data on an @Entity") 🟡 [#89](https://github.com/Siddardha-CH/spring-check/pull/89 "Add unlimited-upload rule") | — |
 | [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,956 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
 | [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5,829 | ✅ [#6856](https://github.com/melgarafael/DeskcommCRM/pull/6856 "fix(i18n): seletor de período dos relatórios em inglês") | — |
 | [neomjs/neo](https://github.com/neomjs/neo) | 3,362 | ✅ [#24569](https://github.com/neomjs/neo/pull/24569 "fix(tab): a tab's badge stands beside its label (#24564)") | — |
@@ -84,10 +84,10 @@
 | [nxtg-ai/forge-plugin](https://github.com/nxtg-ai/forge-plugin) | 7 | ✅ [#265](https://github.com/nxtg-ai/forge-plugin/pull/265 "docs: CLAUDE.md lists all 12 orchestrator tools and allows blocking hooks") | — |
 | [Helios337/FinFlow](https://github.com/Helios337/FinFlow) | 1 | ✅ [#25](https://github.com/Helios337/FinFlow/pull/25 "Test the tolerance in the Invoice vs PO control (C3)") | — |
 | [skudra-go/ant-docs](https://github.com/skudra-go/ant-docs) | 0 | ✅ [#43](https://github.com/skudra-go/ant-docs/pull/43 "docs: map KindInvalid and KindConflict in the errors-to-HTTP function") | — |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,262 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,263 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,626 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,447 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
-| [google/adk-python](https://github.com/google/adk-python) | 22,833 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
+| [google/adk-python](https://github.com/google/adk-python) | 22,836 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,166 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
 | [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,639 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
 | [apache/gravitino](https://github.com/apache/gravitino) | 3,525 | ⚪ [#15964](https://github.com/apache/gravitino/pull/15964 "[#15960] fix(core): Refuse non-cascading schema drop when it has functions or semantic models") | — |
@@ -116,6 +116,7 @@
 | [LittleAndi/keydral](https://github.com/LittleAndi/keydral) | 0 | 🟡 [#41](https://github.com/LittleAndi/keydral/pull/41 "docs: fix Swagger path, ports, Keycloak realm and .NET image (#36)") | — |
 | [pingtux/kalkunet-tools](https://github.com/pingtux/kalkunet-tools) | 0 | 🟡 [#8](https://github.com/pingtux/kalkunet-tools/pull/8 "feat(sandbox): focus sidebar search with Ctrl+K / Cmd+K") 🟡 [#7](https://github.com/pingtux/kalkunet-tools/pull/7 "Add saw-blade kerf (mm) parameter to 2D Cut List Optimizer") | — |
 | [ramazon07-cmd/django-csv-preflight](https://github.com/ramazon07-cmd/django-csv-preflight) | 0 | 🟡 [#27](https://github.com/ramazon07-cmd/django-csv-preflight/pull/27 "Test a file that starts with a byte order mark") | — |
+| [zauberstern/laicai](https://github.com/zauberstern/laicai) | 0 | 🟡 [#48](https://github.com/zauberstern/laicai/pull/48 "Read a dividend notice in French") | — |
 <!-- CONTRIBUTIONS:END -->
 
 <sub>Tables refresh hourly from the GitHub API.</sub>
