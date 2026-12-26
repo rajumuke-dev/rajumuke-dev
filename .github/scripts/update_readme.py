@@ -45,6 +45,37 @@ def write_badge(total: int) -> None:
         f.write(svg)
 
 
+def write_stats_card() -> None:
+    user = get(f"/users/{USER}")
+    repos = [r for r in get(f"/users/{USER}/repos?per_page=100&type=owner") if not r["fork"]]
+    stars = sum(r["stargazers_count"] for r in repos)
+    prs = get("/search/issues?q=" + urllib.parse.quote(f"author:{USER} type:pr -user:{USER}") + "&per_page=1")["total_count"]
+    merged = get("/search/issues?q=" + urllib.parse.quote(f"author:{USER} type:pr is:merged -user:{USER}") + "&per_page=1")["total_count"]
+    langs: dict[str, int] = {}
+    for r in repos:
+        if r["language"]:
+            langs[r["language"]] = langs.get(r["language"], 0) + 1
+    top = sorted(langs.items(), key=lambda kv: (-kv[1], kv[0]))[:5]
+    font = 'font-family="Segoe UI, Ubuntu, sans-serif"'
+    stats = [("Public repositories", len(repos)), ("Stars earned", stars), ("Pull requests to other projects", prs),
+             ("Pull requests merged", merged), ("Followers", user["followers"])]
+    rows = "".join(f'<text x="25" y="{70 + 25 * i}" {font} font-size="14" fill="#599CAB">{label}</text>'
+                   f'<text x="270" y="{70 + 25 * i}" text-anchor="end" {font} font-size="14" font-weight="700" fill="#2AA889">{value:,}</text>'
+                   for i, (label, value) in enumerate(stats))
+    lang_rows = "".join(f'<text x="310" y="{70 + 25 * i}" {font} font-size="14" fill="#599CAB">{name}</text>'
+                        f'<text x="470" y="{70 + 25 * i}" text-anchor="end" {font} font-size="14" font-weight="700" fill="#2AA889">{n} repos</text>'
+                        for i, (name, n) in enumerate(top))
+    svg = (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200">'
+        '<rect width="495" height="200" rx="4.5" fill="#0C1014"/>'
+        f'<text x="25" y="35" {font} font-size="18" font-weight="600" fill="#2AA889">GitHub stats</text>'
+        f'<text x="310" y="35" {font} font-size="18" font-weight="600" fill="#2AA889">Top languages</text>'
+        f'{rows}{lang_rows}</svg>\n'
+    )
+    with open("stats/github-stats.svg", "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def cell(text: str) -> str:
     return " ".join(text.split()).replace("|", "\\|")
 
@@ -88,6 +119,7 @@ def contributions() -> str:
 
     total = total_contributions()
     write_badge(total)
+    write_stats_card()
     prs_total = sum(len(r["merged"]) + len(r["open"]) + len(r["closed"]) for r in repos.values())
     merged = sum(len(r["merged"]) for r in repos.values())
     issues_total = sum(len(r["issues"]) for r in repos.values())
