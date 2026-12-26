@@ -55,9 +55,9 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**297** public contributions in the last year.
+**300** public contributions in the last year.
 
-**95** pull requests (**42** merged) and **5** issues reported across **53** projects.
+**98** pull requests (**42** merged) and **5** issues reported across **53** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -96,7 +96,7 @@
 | [LedFx/LedFx](https://github.com/LedFx/LedFx) | 2,133 | 🟡 [#3439](https://github.com/LedFx/LedFx/pull/3439 "refactor(audio): read aubio's pitch, onsets and beats by name") | — |
 | [boxed/mutmut](https://github.com/boxed/mutmut) | 1,664 | ⚪ [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 1,389 | ⚪ [#289](https://github.com/study8677/repobrain/pull/289 "fix: validate scaffold destination before creating directories") | — |
-| [Aletheore/Aletheore](https://github.com/Aletheore/Aletheore) | 766 | 🟡 [#2296](https://github.com/Aletheore/Aletheore/pull/2296 "Coverage: accept LCOV 2.2+ function, MC/DC and call-graph records") | — |
+| [Aletheore/Aletheore](https://github.com/Aletheore/Aletheore) | 766 | 🟡 [#2299](https://github.com/Aletheore/Aletheore/pull/2299 "fix(healthcheck): one bad endpoint no longer stops the run") 🟡 [#2298](https://github.com/Aletheore/Aletheore/pull/2298 "Recognize GPLv3, AGPLv3, MPLv2, Apache2 and similar license spellings") 🟡 [#2297](https://github.com/Aletheore/Aletheore/pull/2297 "Skip vulnerability check when OSV.dev reply is not readable JSON") 🟡 [#2296](https://github.com/Aletheore/Aletheore/pull/2296 "Coverage: accept LCOV 2.2+ function, MC/DC and call-graph records") | — |
 | [theofidry/awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) | 484 | 🟡 [#108](https://github.com/theofidry/awesome-mutation-testing/pull/108 "Add mutantswarm to Related tools") | — |
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) | 211 | 🟡 [#1447](https://github.com/prapaa-ai/agav/pull/1447 "fix: skip self-update when agav is bundled inside another app") | — |
 | [skudra-go/ant](https://github.com/skudra-go/ant) | 154 | ⚪ [#654](https://github.com/skudra-go/ant/pull/654 "fix: read only the first row in Raw(...).First with pgxext") | — |
