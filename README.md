@@ -55,9 +55,9 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**296** public contributions in the last year.
+**297** public contributions in the last year.
 
-**94** pull requests (**42** merged) and **5** issues reported across **52** projects.
+**95** pull requests (**42** merged) and **5** issues reported across **53** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -86,7 +86,7 @@
 | [skudra-go/ant-docs](https://github.com/skudra-go/ant-docs) | 0 | ✅ [#43](https://github.com/skudra-go/ant-docs/pull/43 "docs: map KindInvalid and KindConflict in the errors-to-HTTP function") | — |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,262 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,626 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,445 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,447 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
 | [google/adk-python](https://github.com/google/adk-python) | 22,833 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,166 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
 | [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,639 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
@@ -96,6 +96,7 @@
 | [LedFx/LedFx](https://github.com/LedFx/LedFx) | 2,133 | 🟡 [#3439](https://github.com/LedFx/LedFx/pull/3439 "refactor(audio): read aubio's pitch, onsets and beats by name") | — |
 | [boxed/mutmut](https://github.com/boxed/mutmut) | 1,664 | ⚪ [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 1,389 | ⚪ [#289](https://github.com/study8677/repobrain/pull/289 "fix: validate scaffold destination before creating directories") | — |
+| [Aletheore/Aletheore](https://github.com/Aletheore/Aletheore) | 766 | 🟡 [#2296](https://github.com/Aletheore/Aletheore/pull/2296 "Coverage: accept LCOV 2.2+ function, MC/DC and call-graph records") | — |
 | [theofidry/awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) | 484 | 🟡 [#108](https://github.com/theofidry/awesome-mutation-testing/pull/108 "Add mutantswarm to Related tools") | — |
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) | 211 | 🟡 [#1447](https://github.com/prapaa-ai/agav/pull/1447 "fix: skip self-update when agav is bundled inside another app") | — |
 | [skudra-go/ant](https://github.com/skudra-go/ant) | 154 | ⚪ [#654](https://github.com/skudra-go/ant/pull/654 "fix: read only the first row in Raw(...).First with pgxext") | — |
