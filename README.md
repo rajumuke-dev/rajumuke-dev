@@ -55,9 +55,9 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**382** public contributions in the last year.
+**390** public contributions in the last year.
 
-**129** pull requests (**61** merged) and **5** issues reported across **75** projects.
+**133** pull requests (**61** merged) and **5** issues reported across **79** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -100,10 +100,11 @@
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,167 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
 | [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,645 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
 | [apache/gravitino](https://github.com/apache/gravitino) | 3,526 | ⚪ [#15964](https://github.com/apache/gravitino/pull/15964 "[#15960] fix(core): Refuse non-cascading schema drop when it has functions or semantic models") | — |
-| [zzet/gortex](https://github.com/zzet/gortex) | 3,057 | ⚪ [#3219](https://github.com/zzet/gortex/pull/3219 "fix(hooks): don't read the first path as the pattern with grep/rg -f") | — |
+| [zzet/gortex](https://github.com/zzet/gortex) | 3,058 | ⚪ [#3219](https://github.com/zzet/gortex/pull/3219 "fix(hooks): don't read the first path as the pattern with grep/rg -f") | — |
 | [study8677/awesome-architecture](https://github.com/study8677/awesome-architecture) | 2,643 | 🟡 [#97](https://github.com/study8677/awesome-architecture/pull/97 "Detect out-of-range quiz answer indexes in docs check") | — |
 | [LedFx/LedFx](https://github.com/LedFx/LedFx) | 2,135 | 🟡 [#3439](https://github.com/LedFx/LedFx/pull/3439 "refactor(audio): read aubio's pitch, onsets and beats by name") | — |
 | [boxed/mutmut](https://github.com/boxed/mutmut) | 1,664 | ⚪ [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
+| [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) | 1,577 | ⚪ [#7178](https://github.com/Silo-Server/silo-server/pull/7178 "fix(web): show unloaded playback log counts as not loaded") | — |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 1,389 | ⚪ [#289](https://github.com/study8677/repobrain/pull/289 "fix: validate scaffold destination before creating directories") | — |
 | [theofidry/awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) | 485 | 🟡 [#108](https://github.com/theofidry/awesome-mutation-testing/pull/108 "Add mutantswarm to Related tools") | — |
 | [brunnojob/reporelief](https://github.com/brunnojob/reporelief) | 478 | ⚪ [#28](https://github.com/brunnojob/reporelief/pull/28 "feat(cli): add --init to generate a starter config") ⚪ [#27](https://github.com/brunnojob/reporelief/pull/27 "feat(cli): add --output <file> flag to save reports cross-platform") | — |
@@ -111,6 +112,7 @@
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) | 211 | 🟡 [#1447](https://github.com/prapaa-ai/agav/pull/1447 "fix: skip self-update when agav is bundled inside another app") | — |
 | [skudra-go/ant](https://github.com/skudra-go/ant) | 154 | ⚪ [#654](https://github.com/skudra-go/ant/pull/654 "fix: read only the first row in Raw(...).First with pgxext") | — |
 | [hpoenixf/fundlix](https://github.com/hpoenixf/fundlix) | 59 | 🟡 [#1014](https://github.com/hpoenixf/fundlix/pull/1014 "FLX-1013: make account returns CLI help succeed") | — |
+| [Javbomb/tesseract-vp](https://github.com/Javbomb/tesseract-vp) | 31 | 🟡 [#262](https://github.com/Javbomb/tesseract-vp/pull/262 "Info page: HDR passthrough no longer says 'On hold, paused'") | — |
 | [AryamanSi17/synthetic-consumer-research](https://github.com/AryamanSi17/synthetic-consumer-research) | 18 | 🟡 [#55](https://github.com/AryamanSi17/synthetic-consumer-research/pull/55 "tests: make tests/ easy to run") 🟡 [#54](https://github.com/AryamanSi17/synthetic-consumer-research/pull/54 "fix(interview): stop early when --answers or --questions is below 1") | — |
 | [TheGuyDangerous/Syncy](https://github.com/TheGuyDangerous/Syncy) | 10 | ⚪ [#115](https://github.com/TheGuyDangerous/Syncy/pull/115 "desktop/engine: stop syncyd when the app exits") | — |
 | [Kartik8Dwivedi/Ditto](https://github.com/Kartik8Dwivedi/Ditto) | 6 | 🟡 [#224](https://github.com/Kartik8Dwivedi/Ditto/pull/224 "test(web): cover TruthBadge so predicted output never reads as executed") 🟡 [#223](https://github.com/Kartik8Dwivedi/Ditto/pull/223 "fix(frontend): guard theme toggle localStorage write") 🟡 [#222](https://github.com/Kartik8Dwivedi/Ditto/pull/222 "test: cover useCopyToClipboard, including the failure path") | — |
@@ -118,7 +120,7 @@
 | [lucasfbb/sunup](https://github.com/lucasfbb/sunup) | 2 | 🟡 [#46](https://github.com/lucasfbb/sunup/pull/46 "Ignore accents in quick open (Ctrl+P)") 🟡 [#45](https://github.com/lucasfbb/sunup/pull/45 "Add 'Hora atual' / 'Current time' to the '/' menu") | — |
 | [ramazon07-cmd/django-csv-preflight](https://github.com/ramazon07-cmd/django-csv-preflight) | 2 | 🟡 [#27](https://github.com/ramazon07-cmd/django-csv-preflight/pull/27 "Test a file that starts with a byte order mark") | — |
 | [SubstrateCo/substrate](https://github.com/SubstrateCo/substrate) | 2 | ⚪ [#648](https://github.com/SubstrateCo/substrate/pull/648 "fix(server): reject invalid all-day calendar dates before normalization") | — |
-| [Elite407/MySlate](https://github.com/Elite407/MySlate) | 1 | 🟡 [#94](https://github.com/Elite407/MySlate/pull/94 "fix(accounts): remove the old emailed-link password reset") | — |
+| [Elite407/MySlate](https://github.com/Elite407/MySlate) | 1 | ⚪ [#94](https://github.com/Elite407/MySlate/pull/94 "fix(accounts): remove the old emailed-link password reset") | — |
 | [FairyTail-100/Zoetrope](https://github.com/FairyTail-100/Zoetrope) | 1 | ⚪ [#37](https://github.com/FairyTail-100/Zoetrope/pull/37 "Announce displayed frame number on inspector slider") | — |
 | [Juste012/Ivoiretchat](https://github.com/Juste012/Ivoiretchat) | 1 | 🟡 [#11](https://github.com/Juste012/Ivoiretchat/pull/11 "test: ajouter des tests unitaires du protocole WebSocket") 🟡 [#10](https://github.com/Juste012/Ivoiretchat/pull/10 "fix: effacer les messages à l'écran quand le partenaire part") | — |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | 🟡 [#28](https://github.com/nrzz/claude-cost-guard/pull/28 "Show the typed number in the bare-number amount error") | — |
@@ -131,9 +133,11 @@
 | [Balanov/setti](https://github.com/Balanov/setti) | 0 | 🟡 [#4](https://github.com/Balanov/setti/pull/4 "Add --json flag to print the settings catalog") | — |
 | [ELION-Global/elion-web](https://github.com/ELION-Global/elion-web) | 0 | 🟡 [#56](https://github.com/ELION-Global/elion-web/pull/56 "fix(test): discover tests on Node 22 (#55)") | — |
 | [HIMTI-Binus-University/HIMTI-Internal-Backend](https://github.com/HIMTI-Binus-University/HIMTI-Internal-Backend) | 0 | 🟡 [#105](https://github.com/HIMTI-Binus-University/HIMTI-Internal-Backend/pull/105 "fix(users): let lecturers and Other members update their profile") | — |
+| [Krafty-Sprouts-Media-LLC/Stackstead](https://github.com/Krafty-Sprouts-Media-LLC/Stackstead) | 0 | 🟡 [#2495](https://github.com/Krafty-Sprouts-Media-LLC/Stackstead/pull/2495 "Server page: say builds are off, and 1 copy fits") | — |
 | [krinaspil/tabheal](https://github.com/krinaspil/tabheal) | 0 | 🟡 [#19](https://github.com/krinaspil/tabheal/pull/19 "Add --max-quarantine-ratio to heal and replay CLI") 🟡 [#18](https://github.com/krinaspil/tabheal/pull/18 "Support Swiss apostrophe grouping (1'234.56) in repair_number_text") 🟡 [#17](https://github.com/krinaspil/tabheal/pull/17 "Add init-schema CLI subcommand to infer a starter schema") 🟡 [#15](https://github.com/krinaspil/tabheal/pull/15 "Add FastAPI upload example under examples/") 🟡 [#14](https://github.com/krinaspil/tabheal/pull/14 "Add PyPI Trusted Publishing workflow on GitHub Release") 🟡 [#13](https://github.com/krinaspil/tabheal/pull/13 "Add --dry-run to heal and replay CLI") 🟡 [#12](https://github.com/krinaspil/tabheal/pull/12 "Add JSON Lines output for --out and --quarantine") 🟡 [#11](https://github.com/krinaspil/tabheal/pull/11 "Support percentage strings in numeric coercion (opt-in)") | — |
 | [ledger-lantern/uae-finance-tools](https://github.com/ledger-lantern/uae-finance-tools) | 0 | 🟡 [#7](https://github.com/ledger-lantern/uae-finance-tools/pull/7 "Invoice ageing: let the user choose the age bands") 🟡 [#6](https://github.com/ledger-lantern/uae-finance-tools/pull/6 "Accept dates like 05-Jan-2026") | — |
 | [LittleAndi/keydral](https://github.com/LittleAndi/keydral) | 0 | 🟡 [#41](https://github.com/LittleAndi/keydral/pull/41 "docs: fix Swagger path, ports, Keycloak realm and .NET image (#36)") | — |
+| [MRAIA-ORG/linkja-core](https://github.com/MRAIA-ORG/linkja-core) | 0 | 🟡 [#28](https://github.com/MRAIA-ORG/linkja-core/pull/28 "fix(core): refuse empty or out-of-range header fields on write and an empty PIDHASH on read") | — |
 | [MRAIA-ORG/linkja-hashing](https://github.com/MRAIA-ORG/linkja-hashing) | 0 | 🟡 [#39](https://github.com/MRAIA-ORG/linkja-hashing/pull/39 "fix(hashing): ignore a UTF-8 byte order mark at the start of the patient file") | — |
 | [pingtux/kalkunet-tools](https://github.com/pingtux/kalkunet-tools) | 0 | 🟡 [#8](https://github.com/pingtux/kalkunet-tools/pull/8 "feat(sandbox): focus sidebar search with Ctrl+K / Cmd+K") 🟡 [#7](https://github.com/pingtux/kalkunet-tools/pull/7 "Add saw-blade kerf (mm) parameter to 2D Cut List Optimizer") | — |
 | [RightLoop/JianpuFlow](https://github.com/RightLoop/JianpuFlow) | 0 | 🟡 [#16](https://github.com/RightLoop/JianpuFlow/pull/16 "Fix SRT error numbering after skipped cues") | — |
