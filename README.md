@@ -55,9 +55,9 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**358** public contributions in the last year.
+**368** public contributions in the last year.
 
-**121** pull requests (**58** merged) and **5** issues reported across **67** projects.
+**125** pull requests (**60** merged) and **5** issues reported across **71** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -88,11 +88,13 @@
 | [sujalmallick/pqc-migration-skill](https://github.com/sujalmallick/pqc-migration-skill) | 39 | ✅ [#292](https://github.com/sujalmallick/pqc-migration-skill/pull/292 "fix(scan): classify .t (Cram/Perl) test files as tests") | — |
 | [nxtg-ai/forge-plugin](https://github.com/nxtg-ai/forge-plugin) | 7 | ✅ [#265](https://github.com/nxtg-ai/forge-plugin/pull/265 "docs: CLAUDE.md lists all 12 orchestrator tools and allows blocking hooks") | — |
 | [Helios337/FinFlow](https://github.com/Helios337/FinFlow) | 2 | ✅ [#25](https://github.com/Helios337/FinFlow/pull/25 "Test the tolerance in the Invoice vs PO control (C3)") | — |
+| [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | ✅ [#55](https://github.com/mohmad-dev/egypt-id-js/pull/55 "feat: add getSerialNumber helper") | — |
+| [brishabkc24/interview-commons](https://github.com/brishabkc24/interview-commons) | 0 | ✅ [#34](https://github.com/brishabkc24/interview-commons/pull/34 "Right-to-left languages: set the text direction of questions") | — |
 | [freesialuo/contrib-scout](https://github.com/freesialuo/contrib-scout) | 0 | ✅ [#53](https://github.com/freesialuo/contrib-scout/pull/53 "ci: read the MSRV from rust-version in Cargo.toml") | — |
 | [skudra-go/ant-docs](https://github.com/skudra-go/ant-docs) | 0 | ✅ [#43](https://github.com/skudra-go/ant-docs/pull/43 "docs: map KindInvalid and KindConflict in the errors-to-HTTP function") | — |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,285 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
 | [agno-agi/agno](https://github.com/agno-agi/agno) | 43,625 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,458 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,459 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
 | [google/adk-python](https://github.com/google/adk-python) | 22,845 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
 | [camel-ai/camel](https://github.com/camel-ai/camel) | 18,167 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
 | [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,645 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
@@ -104,6 +106,7 @@
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 1,389 | ⚪ [#289](https://github.com/study8677/repobrain/pull/289 "fix: validate scaffold destination before creating directories") | — |
 | [theofidry/awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) | 485 | 🟡 [#108](https://github.com/theofidry/awesome-mutation-testing/pull/108 "Add mutantswarm to Related tools") | — |
 | [brunnojob/reporelief](https://github.com/brunnojob/reporelief) | 478 | ⚪ [#28](https://github.com/brunnojob/reporelief/pull/28 "feat(cli): add --init to generate a starter config") ⚪ [#27](https://github.com/brunnojob/reporelief/pull/27 "feat(cli): add --output <file> flag to save reports cross-platform") | — |
+| [DresdenGman/EPSILON-trading-simulator](https://github.com/DresdenGman/EPSILON-trading-simulator) | 295 | 🟡 [#90](https://github.com/DresdenGman/EPSILON-trading-simulator/pull/90 "Docs: update case 001 API request and lab steps for v3") | — |
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav) | 211 | 🟡 [#1447](https://github.com/prapaa-ai/agav/pull/1447 "fix: skip self-update when agav is bundled inside another app") | — |
 | [skudra-go/ant](https://github.com/skudra-go/ant) | 154 | ⚪ [#654](https://github.com/skudra-go/ant/pull/654 "fix: read only the first row in Raw(...).First with pgxext") | — |
 | [hpoenixf/fundlix](https://github.com/hpoenixf/fundlix) | 59 | 🟡 [#1014](https://github.com/hpoenixf/fundlix/pull/1014 "FLX-1013: make account returns CLI help succeed") | — |
@@ -113,17 +116,18 @@
 | [Kesh3805/parergon](https://github.com/Kesh3805/parergon) | 2 | 🟡 [#9](https://github.com/Kesh3805/parergon/pull/9 "Read more units from field names: kW, °C, m², km/h") 🟡 [#8](https://github.com/Kesh3805/parergon/pull/8 "Spell out dist, dur, wt and tel in field labels") | — |
 | [lucasfbb/sunup](https://github.com/lucasfbb/sunup) | 2 | 🟡 [#46](https://github.com/lucasfbb/sunup/pull/46 "Ignore accents in quick open (Ctrl+P)") 🟡 [#45](https://github.com/lucasfbb/sunup/pull/45 "Add 'Hora atual' / 'Current time' to the '/' menu") | — |
 | [ramazon07-cmd/django-csv-preflight](https://github.com/ramazon07-cmd/django-csv-preflight) | 2 | 🟡 [#27](https://github.com/ramazon07-cmd/django-csv-preflight/pull/27 "Test a file that starts with a byte order mark") | — |
+| [SubstrateCo/substrate](https://github.com/SubstrateCo/substrate) | 2 | ⚪ [#648](https://github.com/SubstrateCo/substrate/pull/648 "fix(server): reject invalid all-day calendar dates before normalization") | — |
 | [FairyTail-100/Zoetrope](https://github.com/FairyTail-100/Zoetrope) | 1 | ⚪ [#37](https://github.com/FairyTail-100/Zoetrope/pull/37 "Announce displayed frame number on inspector slider") | — |
 | [Juste012/Ivoiretchat](https://github.com/Juste012/Ivoiretchat) | 1 | 🟡 [#11](https://github.com/Juste012/Ivoiretchat/pull/11 "test: ajouter des tests unitaires du protocole WebSocket") 🟡 [#10](https://github.com/Juste012/Ivoiretchat/pull/10 "fix: effacer les messages à l'écran quand le partenaire part") | — |
-| [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js) | 1 | 🟡 [#55](https://github.com/mohmad-dev/egypt-id-js/pull/55 "feat: add getSerialNumber helper") | — |
 | [nrzz/claude-cost-guard](https://github.com/nrzz/claude-cost-guard) | 1 | 🟡 [#28](https://github.com/nrzz/claude-cost-guard/pull/28 "Show the typed number in the bare-number amount error") | — |
 | [OlexiyOdarchuk/monobank-rs](https://github.com/OlexiyOdarchuk/monobank-rs) | 1 | 🟡 [#392](https://github.com/OlexiyOdarchuk/monobank-rs/pull/392 "docs(core): dedup SQL ends a claim at expires_at <= now()") | — |
 | [Raj-Purohith-Arjun/askback](https://github.com/Raj-Purohith-Arjun/askback) | 1 | 🟡 [#35](https://github.com/Raj-Purohith-Arjun/askback/pull/35 "fix(cli): reject an unknown --log-level with a usage error") ⚪ [#37](https://github.com/Raj-Purohith-Arjun/askback/pull/37 "fix(datasets): unparseable YAML/JSON suite is a DatasetError, not a traceback") ⚪ [#36](https://github.com/Raj-Purohith-Arjun/askback/pull/36 "fix(cli): refuse --workers below 1") ⚪ [#34](https://github.com/Raj-Purohith-Arjun/askback/pull/34 "fix(cli): reject an unknown --format before any case runs") | — |
+| [Shreyvats01/chess](https://github.com/Shreyvats01/chess) | 1 | 🟡 [#58](https://github.com/Shreyvats01/chess/pull/58 "Add a switch for vibration in Settings") | — |
 | [Sonichigo/validYML](https://github.com/Sonichigo/validYML) | 1 | 🟡 [#29](https://github.com/Sonichigo/validYML/pull/29 "SBX013: validate sandboxOptions keys and the type of cpus") 🟡 [#28](https://github.com/Sonichigo/validYML/pull/28 "Tests: add more cases for the Kubernetes cleaner") 🟡 [#27](https://github.com/Sonichigo/validYML/pull/27 "Kubernetes: warn on runAsUser: 0 and allowPrivilegeEscalation: true") 🟡 [#26](https://github.com/Sonichigo/validYML/pull/26 "SBX009: report unknown top-level fields in sbxenv.yaml") 🟡 [#25](https://github.com/Sonichigo/validYML/pull/25 "MCP: flag credentials embedded in a server URL") | — |
 | [sricharanreddycheruku/ml-failure-lab](https://github.com/sricharanreddycheruku/ml-failure-lab) | 1 | 🟡 [#153](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/153 "check-split: report time values without a UTC offset") | — |
 | [Balanov/setti](https://github.com/Balanov/setti) | 0 | 🟡 [#4](https://github.com/Balanov/setti/pull/4 "Add --json flag to print the settings catalog") | — |
-| [brishabkc24/interview-commons](https://github.com/brishabkc24/interview-commons) | 0 | 🟡 [#34](https://github.com/brishabkc24/interview-commons/pull/34 "Right-to-left languages: set the text direction of questions") | — |
 | [ELION-Global/elion-web](https://github.com/ELION-Global/elion-web) | 0 | 🟡 [#56](https://github.com/ELION-Global/elion-web/pull/56 "fix(test): discover tests on Node 22 (#55)") | — |
+| [HIMTI-Binus-University/HIMTI-Internal-Backend](https://github.com/HIMTI-Binus-University/HIMTI-Internal-Backend) | 0 | 🟡 [#105](https://github.com/HIMTI-Binus-University/HIMTI-Internal-Backend/pull/105 "fix(users): let lecturers and Other members update their profile") | — |
 | [krinaspil/tabheal](https://github.com/krinaspil/tabheal) | 0 | 🟡 [#19](https://github.com/krinaspil/tabheal/pull/19 "Add --max-quarantine-ratio to heal and replay CLI") 🟡 [#18](https://github.com/krinaspil/tabheal/pull/18 "Support Swiss apostrophe grouping (1'234.56) in repair_number_text") 🟡 [#17](https://github.com/krinaspil/tabheal/pull/17 "Add init-schema CLI subcommand to infer a starter schema") 🟡 [#15](https://github.com/krinaspil/tabheal/pull/15 "Add FastAPI upload example under examples/") 🟡 [#14](https://github.com/krinaspil/tabheal/pull/14 "Add PyPI Trusted Publishing workflow on GitHub Release") 🟡 [#13](https://github.com/krinaspil/tabheal/pull/13 "Add --dry-run to heal and replay CLI") 🟡 [#12](https://github.com/krinaspil/tabheal/pull/12 "Add JSON Lines output for --out and --quarantine") 🟡 [#11](https://github.com/krinaspil/tabheal/pull/11 "Support percentage strings in numeric coercion (opt-in)") | — |
 | [ledger-lantern/uae-finance-tools](https://github.com/ledger-lantern/uae-finance-tools) | 0 | 🟡 [#7](https://github.com/ledger-lantern/uae-finance-tools/pull/7 "Invoice ageing: let the user choose the age bands") 🟡 [#6](https://github.com/ledger-lantern/uae-finance-tools/pull/6 "Accept dates like 05-Jan-2026") | — |
 | [LittleAndi/keydral](https://github.com/LittleAndi/keydral) | 0 | 🟡 [#41](https://github.com/LittleAndi/keydral/pull/41 "docs: fix Swagger path, ports, Keycloak realm and .NET image (#36)") | — |
