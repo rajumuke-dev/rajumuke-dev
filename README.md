@@ -55,9 +55,9 @@
 ## 🤝 Open-source contributions
 
 <!-- CONTRIBUTIONS:START -->
-**460** public contributions in the last year.
+**463** public contributions in the last year.
 
-**163** pull requests (**99** merged) and **5** issues reported across **93** projects.
+**163** pull requests (**100** merged) and **5** issues reported across **93** projects.
 
 ✅ merged or fixed · 🟡 in review · 🐛 open issue · ⚪ closed
 
@@ -84,7 +84,7 @@
 | [sricharanreddycheruku/ml-failure-lab](https://github.com/sricharanreddycheruku/ml-failure-lab) | 2 | ✅ [#163](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/163 "check-predictions: compare stored labels with test labels") ✅ [#153](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/153 "check-split: report time values without a UTC offset") | — |
 | [Krafty-Sprouts-Media-LLC/Stackstead](https://github.com/Krafty-Sprouts-Media-LLC/Stackstead) | 0 | ✅ [#2498](https://github.com/Krafty-Sprouts-Media-LLC/Stackstead/pull/2498 "AI page: no up-and-down scrollbar beside the tabs") ✅ [#2495](https://github.com/Krafty-Sprouts-Media-LLC/Stackstead/pull/2495 "Server page: say builds are off, and 1 copy fits") | — |
 | [rjsf-team/react-jsonschema-form](https://github.com/rjsf-team/react-jsonschema-form) | 15,961 | ✅ [#5927](https://github.com/rjsf-team/react-jsonschema-form/pull/5927 "docs: fix remaining typos from #5909") | — |
-| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5,905 | ✅ [#6856](https://github.com/melgarafael/DeskcommCRM/pull/6856 "fix(i18n): seletor de período dos relatórios em inglês") | — |
+| [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM) | 5,906 | ✅ [#6856](https://github.com/melgarafael/DeskcommCRM/pull/6856 "fix(i18n): seletor de período dos relatórios em inglês") | — |
 | [neomjs/neo](https://github.com/neomjs/neo) | 3,369 | ✅ [#24569](https://github.com/neomjs/neo/pull/24569 "fix(tab): a tab's badge stands beside its label (#24564)") | — |
 | [LedFx/LedFx](https://github.com/LedFx/LedFx) | 2,141 | ✅ [#3439](https://github.com/LedFx/LedFx/pull/3439 "refactor(audio): read aubio's pitch, onsets and beats by name") | — |
 | [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | 1,612 | ✅ [#15545](https://github.com/mxsm/rocketmq-rust/pull/15545 "[ISSUE #15543]📝Document boundary behavior of ConsumeQueueTrait time lookup") | — |
@@ -115,17 +115,18 @@
 | [RohitKarra/serverless-perimeter-threat-quarantine](https://github.com/RohitKarra/serverless-perimeter-threat-quarantine) | 0 | ✅ [#5](https://github.com/RohitKarra/serverless-perimeter-threat-quarantine/pull/5 "feat(observability): add Prometheus /metrics endpoint to worker") | — |
 | [skudra-go/ant-docs](https://github.com/skudra-go/ant-docs) | 0 | ✅ [#43](https://github.com/skudra-go/ant-docs/pull/43 "docs: map KindInvalid and KindConflict in the errors-to-HTTP function") | — |
 | [Tuhin-SnapD/trawl](https://github.com/Tuhin-SnapD/trawl) | 0 | ✅ [#10](https://github.com/Tuhin-SnapD/trawl/pull/10 "fix(ui): support HEAD requests on GET routes") | — |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,467 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,673 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,613 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
-| [google/adk-python](https://github.com/google/adk-python) | 22,908 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
-| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,180 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
-| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,663 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
+| [zauberstern/laicai](https://github.com/zauberstern/laicai) | 0 | ✅ [#48](https://github.com/zauberstern/laicai/pull/48 "Read a dividend notice in French") | — |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,469 | 🟡 [#9970](https://github.com/crewAIInc/crewAI/pull/9970 "fix(agents): avoid catastrophic regex backtracking in agent output parser") | 🐛 [#9969](https://github.com/crewAIInc/crewAI/issues/9969 "[BUG] Agent output parser hangs on long whitespace after 'Action:' (catastrophic regex backtracking)") |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 43,672 | — | 🐛 [#12049](https://github.com/agno-agi/agno/issues/12049 "[Bug] Shell tool timeouts leave the command's child processes running, and arun_command ignores its timeout") |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | 42,617 | — | ✅ [#6671](https://github.com/github/awesome-copilot/issues/6671 "[External Plugin]: mutantswarm") |
+| [google/adk-python](https://github.com/google/adk-python) | 22,911 | — | 🐛 [#8452](https://github.com/google/adk-python/issues/8452 "ExecuteBashTool timeout is not enforced when the command leaves a process in its own session") |
+| [camel-ai/camel](https://github.com/camel-ai/camel) | 18,181 | — | 🐛 [#4579](https://github.com/camel-ai/camel/issues/4579 "[BUG] PythonVerifier leaves solution processes running after a timeout") |
+| [trustgraph-ai/trustgraph](https://github.com/trustgraph-ai/trustgraph) | 3,664 | 🟡 [#1444](https://github.com/trustgraph-ai/trustgraph/pull/1444 "Fix recursive chunker offsets and add randomized invariant tests") | — |
 | [apache/gravitino](https://github.com/apache/gravitino) | 3,536 | ⚪ [#15964](https://github.com/apache/gravitino/pull/15964 "[#15960] fix(core): Refuse non-cascading schema drop when it has functions or semantic models") | — |
-| [zzet/gortex](https://github.com/zzet/gortex) | 3,114 | ⚪ [#3219](https://github.com/zzet/gortex/pull/3219 "fix(hooks): don't read the first path as the pattern with grep/rg -f") | — |
+| [zzet/gortex](https://github.com/zzet/gortex) | 3,113 | ⚪ [#3219](https://github.com/zzet/gortex/pull/3219 "fix(hooks): don't read the first path as the pattern with grep/rg -f") | — |
 | [study8677/awesome-architecture](https://github.com/study8677/awesome-architecture) | 2,656 | 🟡 [#97](https://github.com/study8677/awesome-architecture/pull/97 "Detect out-of-range quiz answer indexes in docs check") | — |
-| [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) | 1,699 | ⚪ [#7178](https://github.com/Silo-Server/silo-server/pull/7178 "fix(web): show unloaded playback log counts as not loaded") | — |
-| [boxed/mutmut](https://github.com/boxed/mutmut) | 1,680 | ⚪ [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
+| [Silo-Server/silo-server](https://github.com/Silo-Server/silo-server) | 1,703 | ⚪ [#7178](https://github.com/Silo-Server/silo-server/pull/7178 "fix(web): show unloaded playback log counts as not loaded") | — |
+| [boxed/mutmut](https://github.com/boxed/mutmut) | 1,681 | ⚪ [#655](https://github.com/boxed/mutmut/pull/655 "End processes a mutant's tests start along with its worker") | — |
 | [study8677/repobrain](https://github.com/study8677/repobrain) | 1,395 | ⚪ [#289](https://github.com/study8677/repobrain/pull/289 "fix: validate scaffold destination before creating directories") | — |
 | [brunnojob/reporelief](https://github.com/brunnojob/reporelief) | 513 | ⚪ [#28](https://github.com/brunnojob/reporelief/pull/28 "feat(cli): add --init to generate a starter config") ⚪ [#27](https://github.com/brunnojob/reporelief/pull/27 "feat(cli): add --output <file> flag to save reports cross-platform") | — |
 | [theofidry/awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) | 485 | 🟡 [#108](https://github.com/theofidry/awesome-mutation-testing/pull/108 "Add mutantswarm to Related tools") | — |
@@ -155,7 +156,6 @@
 | [MRAIA-ORG/linkja-hashing](https://github.com/MRAIA-ORG/linkja-hashing) | 0 | 🟡 [#39](https://github.com/MRAIA-ORG/linkja-hashing/pull/39 "fix(hashing): ignore a UTF-8 byte order mark at the start of the patient file") | — |
 | [Muhsin2007/chat-mover](https://github.com/Muhsin2007/chat-mover) | 0 | 🟡 [#11](https://github.com/Muhsin2007/chat-mover/pull/11 "Hide passwords inside database addresses") | — |
 | [pingtux/kalkunet-tools](https://github.com/pingtux/kalkunet-tools) | 0 | 🟡 [#8](https://github.com/pingtux/kalkunet-tools/pull/8 "feat(sandbox): focus sidebar search with Ctrl+K / Cmd+K") 🟡 [#7](https://github.com/pingtux/kalkunet-tools/pull/7 "Add saw-blade kerf (mm) parameter to 2D Cut List Optimizer") | — |
-| [zauberstern/laicai](https://github.com/zauberstern/laicai) | 0 | 🟡 [#48](https://github.com/zauberstern/laicai/pull/48 "Read a dividend notice in French") | — |
 <!-- CONTRIBUTIONS:END -->
 
 <sub>Tables refresh hourly from the GitHub API.</sub>
